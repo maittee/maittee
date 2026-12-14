@@ -41,8 +41,10 @@
       Git / GitLab
     </td>
     <td align="center" width="150">
-      <img src="https://cdn.worldvectorlogo.com/logos/uipath-1.svg" alt="UiPath" height="45" /><br />
-      <strong>Automation</strong><br />
+      <img src="https://thesvg.org/icons/playwright/default.svg" alt="playwright" width="60" height="60" />
+      <img src="https://skillicons.dev/icons?i=typescript" alt="typescript" /><br />
+      <strong>Testing & Automation</strong><br />
+      Playwright + Typescript /
       UiPath RPA
     </td>
     <td align="center" width="150">
